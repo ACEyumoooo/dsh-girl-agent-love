@@ -14,7 +14,6 @@ DSH Girl Agent Love is a visual novel plugin for DeepSeek Harness. Create a galg
 - [Subagent mode](#subagent-mode)
 - [Self-healing](#self-healing)
 - [Copyright and licensing](#copyright-and-licensing)
-- [Start a new project](#start-a-new-project)
 - [How to use it](#how-to-use-it)
 - [FAQ](#faq)
 
