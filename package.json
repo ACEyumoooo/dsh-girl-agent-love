@@ -1,0 +1,75 @@
+{
+  "name": "@local/dsh-galgame",
+  "version": "1.0-b",
+  "private": true,
+  "type": "module",
+  "description": "An interactive visual novel plugin for DeepSeek Harness.",
+  "license": "Apache-2.0",
+  "engines": {
+    "dsh": "0.2.1-rc.5 || 0.2.2-rc.1 || 0.2.2-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "README-en.md",
+    "assets/*",
+    "client.js",
+    "cordis.patch.yml",
+    "host/*.js",
+    "icon.svg",
+    "index.js",
+    "locale/*.json",
+    "skills/**",
+    "template/**",
+    "host/tools/**",
+    "standalone-ui.js",
+    "standalone.html",
+    "standalone.css",
+    "vendor/standalone-react.js",
+    "vendor/LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "dshGo": {
+    "v": 1,
+    "title": {
+      "zh": "galgame",
+      "en": "galgame"
+    },
+    "icon": "play",
+    "contributes": {
+      "panels": [
+        {
+          "id": "galgame",
+          "title": "galgame",
+          "icon": "play",
+          "placement": [
+            "chat.panel",
+            "features"
+          ]
+        }
+      ],
+      "composer.strip": [
+        {
+          "id": "galgame-status",
+          "icon": "play",
+          "panel": "galgame"
+        }
+      ]
+    }
+  }
+}

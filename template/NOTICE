@@ -1,0 +1,12 @@
+Based on the galgame Ren'Py Framework
+Copyright 2026 ACE_yumoooo
+
+The original framework code is licensed under the Apache License, Version 2.0.
+See the LICENSE file in the DSH plugin distribution.
+
+The original framework used the Ren'Py engine (https://www.renpy.org/).
+The DSH plugin runs in DeepSeek Harness. Its project template provides
+the starter game files and fonts for that plugin.
+
+This product includes Source Han Sans Lite fonts, licensed under the SIL Open
+Font License 1.1. The license text is at game/fonts/LICENSE-OFL.txt.

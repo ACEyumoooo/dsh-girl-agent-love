@@ -1,0 +1,24 @@
+# NOTICE
+
+GalGame Framework · Harness Edition
+
+本包是把 Girl Agent Love 的 Ren'Py galgame 框架（Apache-2.0）移植为
+DeepSeek Harness 插件的版本。原始框架的生成、预取、剧情树、好感度、
+章节、日记、自愈与生图/语音设计均沿用其思路；移植版用 Harness 的
+Web 前端与 Host 服务替代 Ren'Py 引擎，作品数据格式保持不变。
+
+## 许可证
+
+- 移植版代码：Apache License 2.0（见 LICENSE，沿用原框架）
+- 字体 Source Han Sans Lite：SIL Open Font License 1.1
+  （见 template/game/fonts/LICENSE-OFL.txt），Copyright 2014-2025 Adobe，
+  保留字体名 "Source"
+- 原框架所依赖的 Ren'Py 引擎：MIT + 部分 LGPL。本移植不再分发 Ren'Py
+  引擎文件，因此也不需要随包提供 Ren'Py 的 LICENSE.txt；如果作品里
+  仍保留 Ren'Py 版的 game/ 目录，请保留其中的 LICENSE.txt 与许可链接。
+
+## 内容声明
+
+本分发包不包含任何测试数据、示例剧情或第三方作品素材。
+`template/` 只包含空白模板（世界观模板、人物卡模板、设置模板、写作规范）
+和字体；示例人物、剧情、存档均不在包内。

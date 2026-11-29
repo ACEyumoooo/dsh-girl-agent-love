@@ -1,0 +1,3 @@
+- insert:
+    - id: galgame
+      name: '@local/dsh-galgame'

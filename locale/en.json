@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Galgame Engine",
+    "description": "AI romance visual novel engine that runs inside Harness: generation, sprites, saves, affection, chapters, diary and voice, without Ren'Py."
+  },
+  "panel": "Galgame",
+  "loading": "Preparing the stage…",
+  "ping": "Engine connected",
+  "pingFail": "Connection failed"
+}

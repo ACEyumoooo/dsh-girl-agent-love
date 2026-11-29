@@ -1,0 +1,10 @@
+{
+  "meta": {
+    "title": "Galgame 引擎",
+    "description": "在 Harness 里直接运行的 AI 恋爱视觉小说引擎：生成、立绘、存读档、好感度、章节、日记、语音，不需要 Ren'Py。"
+  },
+  "panel": "Galgame",
+  "loading": "正在准备舞台……",
+  "ping": "引擎连接正常",
+  "pingFail": "连接失败"
+}
