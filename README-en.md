@@ -147,12 +147,7 @@ Pacing self-healing attempts to adjust context size, subagent dispatch, and time
 
 The plugin is open source under the **Apache License 2.0 (Apache-2.0)**. When distributing the plugin or a modified version, follow the [LICENSE](LICENSE), retain the copyright and license notices, and include [NOTICE](NOTICE).
 
-## Start a new project
 
-1. In the Galgame panel, open **Settings → Game Settings → Project Directory**. Select a separate empty directory and let the plugin initialize the template.
-2. Write the worldbuilding and character cards, then add backgrounds and sprites. You can provide `game/opening.json` to specify an opening scene.
-3. In **Settings → Model**, confirm that **Use Harness Model** is enabled. Enable subagents, voices, or on-demand image generation as needed.
-4. Return to the main menu and select **Start Game**.
 
 ## How to use it
 
