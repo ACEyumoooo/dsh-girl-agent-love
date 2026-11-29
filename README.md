@@ -20,9 +20,10 @@ DSH Girl Agent Love 是一个在 DeepSeek Harness 中运行的视觉小说插件
 - [如何使用](#如何使用)
 - [常见问题](#常见问题)
 
-## 项目结构
+## 作品目录
 
 插件安装目录中的 `template/` 提供新作品模板，`skills/girl-agent-love-config/` 提供配置向导。把作品放在单独的目录里，更新插件时可继续使用原作品。
+以下是一个完整的作品应该有的东西。
 
 ```text
 作品目录/
